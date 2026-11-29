@@ -115,6 +115,10 @@
         return;
       }
 
+      if (screen.width <= 655) {
+        return;
+      }
+
       const allButtons = document.querySelectorAll("img");
       
       allButtons.forEach(button => {
@@ -140,6 +144,10 @@
     $("img").mouseleave(function () {
 
       if (this.id == "Logo") {
+        return;
+      }
+
+      if (screen.width <= 655) {
         return;
       }
 
