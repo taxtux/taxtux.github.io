@@ -16,12 +16,22 @@ body {
   transition: height 0.2s;
 }
 
-#logo {
+#Logo {
   transition: height 0.2s;
+}
+
+#Clicks {
+  background: radial-gradient(circle, rgb(111 104 104) 0%, rgb(27 24 24 / 0%) 90%, rgba(27, 24, 24, 1) 100%);
+}
+
+h1 {
+  color: white;
+  transition: 0.2s;
 }
 
 @media only screen and (max-width: 655px) {
   .img {height: 100px;} 
   .img:hover {height: 100px;}
-  #logo{height: 80px;}
+  #logo {height: 80px;}
+  body {background: #1b1818;}
 }
